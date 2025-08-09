@@ -3,7 +3,6 @@ use crate::tg::utils::get_profile_photo_path_and_count;
 use crate::tg::{Backend, SESSION_FILE};
 use anyhow::Result;
 use grammers_client::Update;
-use grammers_session::Session;
 use log::{debug, info};
 use napi_ohos::threadsafe_function::ThreadsafeFunctionCallMode;
 use napi_ohos::tokio;

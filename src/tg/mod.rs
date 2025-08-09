@@ -22,7 +22,7 @@ use grammers_client::{grammers_tl_types as tl, InitParams};
 use grammers_client::{Client, Config, SignInError, Update};
 use grammers_crypto::two_factor_auth::check_p_and_g;
 use grammers_mtsender::ReconnectionPolicy;
-use grammers_session::PackedChat;
+use grammers_client::types::PackedChat;
 use grammers_tl_types::enums::messages::Messages;
 use grammers_tl_types::enums::InputPeer;
 use grammers_tl_types::{Deserializable, Serializable};

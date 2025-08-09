@@ -4,7 +4,7 @@ mod tg;
 
 use crate::tg::types::{CacheSeenChatCallback, ChatType, IncomingMessageCallback, LoadChatsCallback, NativePackedChat, NativeSeenChat, UpdateChatCallback, UpdateUploadProgressCallback};
 use crate::tg::types::{LoginState, NativeChat, NativeMessage};
-use grammers_session::PackedChat;
+use grammers_client::types::PackedChat;
 use hilog::{Builder, LogDomain};
 use log::{debug, error, LevelFilter};
 use napi_derive_ohos::napi;

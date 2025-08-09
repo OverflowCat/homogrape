@@ -72,7 +72,6 @@ pub struct NativePackedChat {
     pub packed_chat: String,
 }
 
-#[derive(Clone)]
 #[napi(object)]
 pub struct NativeRawMessage {
     pub chat_id: i64,
@@ -91,6 +90,10 @@ pub struct NativeMessage {
     pub sender_name: String,
     pub timestamp: i64,
     pub text: String,
+    pub html: String,
+    pub view_count: Option<i32>,
+    pub forward_count: Option<i32>,
+    pub reply_count: Option<i32>,
     pub media_type: MediaType,
     pub edit_timestamp: Option<i64>,
     pub grouped_id: Option<i64>,
@@ -114,6 +117,10 @@ impl NativeMessage {
             sender_name,
             timestamp: raw.date().timestamp(),
             text: raw.text().to_string(),
+            html: raw.html_text(),
+            view_count: raw.view_count(),
+            forward_count: raw.forward_count(),
+            reply_count: raw.reply_count(),
             media_type: MediaType::from(raw.media()),
             edit_timestamp: raw.edit_date().map(|d| d.timestamp()),
             grouped_id: raw.grouped_id(),

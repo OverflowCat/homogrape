@@ -3,8 +3,8 @@ use crate::tg::utils::{get_download_dir, get_media_path, get_profile_photo_path_
 use crate::tg::Backend;
 use anyhow::Result;
 use grammers_client::client::messages::MessageIter;
-use grammers_client::{grammers_tl_types as tl, InputMedia};
-use grammers_tl_types::enums::InputMessage;
+use grammers_client::{InputMedia};
+use grammers_client::types::InputMessage;
 use log::{debug, error};
 use napi_ohos::threadsafe_function::ThreadsafeFunctionCallMode;
 use napi_ohos::tokio;

@@ -5,7 +5,7 @@ use anyhow::Result;
 use dashmap::{DashMap as HashMap, DashSet as HashSet};
 use grammers_client::types::{Chat, Downloadable};
 use grammers_client::{grammers_tl_types as tl, InitParams};
-use grammers_session::PackedChat;
+use grammers_client::types::PackedChat;
 use grammers_tl_types::Serializable;
 use log::{debug, error};
 use napi_ohos::bindgen_prelude::Buffer;

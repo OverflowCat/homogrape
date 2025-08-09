@@ -9,16 +9,14 @@ edition = "2021"
 crate-type = ["cdylib"]
 
 [dependencies]
-napi-ohos = { git = "https://github.com/HomoArk/ohos-rs.git", features = ["async", "tokio_full", "tokio_tracing"] }
-napi-derive-ohos = { git = "https://github.com/HomoArk/ohos-rs.git", version = "1.0.0" }
+napi-ohos = { version = "1.0", features = ["async", "tokio_full", "tokio_tracing"] }
+napi-derive-ohos = { version = "1.0" }
 encoding_rs = "0.8.34"
 log = "0.4.22"
-grammers-crypto = { git = "https://github.com/HomoArk/grammers.git" }
-grammers-client = { git = "https://github.com/HomoArk/grammers.git" }
-grammers-session = { git = "https://github.com/HomoArk/grammers.git" }
-grammers-mtproto = { git = "https://github.com/HomoArk/grammers.git" }
-grammers-mtsender = { git = "https://github.com/HomoArk/grammers.git" }
-grammers-tl-types = { git = "https://github.com/HomoArk/grammers.git" }
+grammers-client = { version = "0.7.0", features = [ "html", "markdown" ] }
+grammers-mtsender = "0.7.0"
+grammers-tl-types = "0.7.0"
+grammers-crypto = "0.7.0"
 simple_logger = { version = "5.0.0", default-features = false, features = ["colors"] }
 ohos-hilog-binding = "0.0.3"
 hilog = { git = "https://github.com/HomoArk/hilog.git" }
@@ -44,7 +42,7 @@ tracing-subscriber = { version = "0.3.18", features = ["tracing-log"] }
 tracing-ohos = { git = "https://github.com/HomoArk/tracing-ohos.git" }
 
 [build-dependencies]
-napi-build-ohos = { git = "https://github.com/HomoArk/ohos-rs.git", version = "1.0.0" }
+napi-build-ohos = { version = "1.0" }
 
 #[patch."https://github.com/HomoArk/grammers.git"]
 #grammers-crypto = { path = "../../../../../../../grammers/lib/grammers-crypto" }
@@ -64,7 +62,7 @@ napi-build-ohos = { git = "https://github.com/HomoArk/ohos-rs.git", version = "1
 
 [profile.release]
 lto = true
-strip = true
+# strip = true
 
 [workspace]
 members = ["xtask"]
